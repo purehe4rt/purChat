@@ -1,0 +1,2 @@
+# Доступные заполнители: <player> - ник игрока, <message> - сообщение.
+chat_format: '<aqua>Чат</aqua> <dark_gray>⋅</dark_gray> <white><player></white> <gray>→</gray> <aqua><message><aqua>'

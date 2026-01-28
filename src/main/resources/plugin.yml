@@ -1,0 +1,7 @@
+name: purChat
+version: '1.0'
+main: dev.pureheart.chat.Loader
+
+api-version: '1.20'
+
+authors: [ pureheart_ ]
